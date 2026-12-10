@@ -1,6 +1,6 @@
 # Medora
 
-A responsive, bilingual (English / Swahili) portfolio-site concept for a Tanzania-rooted pharmaceutical brand. Built with React, Vite, local fonts, and CSS/IntersectionObserver motion—no heavy animation runtime or AI-generated imagery.
+A responsive, bilingual (English / Swahili) editorial portfolio for a Tanzania-rooted pharmaceutical brand. The art direction uses oversized serif/sans typography, warm paper tones, photographic annotations, and a short expandable portfolio index rather than a stock card grid. Built with React, Vite, local fonts, and reduced-motion-aware CSS/IntersectionObserver reveals—no heavy animation runtime or AI-generated imagery.
 
 ## Run locally
 
@@ -20,4 +20,4 @@ Create a production build with `npm run build`.
 
 ## Photography
 
-All three photographs are real Pexels stock images, saved locally in `public/images/`. See [`public/image-credits.md`](public/image-credits.md) for source pages. The portfolio-pack illustrations are original CSS artwork, not photographs or representations of approved products.
+All four photographs are real Pexels stock images, saved locally in `public/images/`. See [`public/image-credits.md`](public/image-credits.md) for source pages. The portfolio-pack illustration is original CSS artwork, not a photograph or representation of an approved product.
